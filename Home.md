@@ -1,4 +1,4 @@
-# 引用类的json数据格式
+# 引用自定义注释类的json数据格式
 ```
      *     @SWG\Parameter(
      *         name="body",
@@ -8,7 +8,7 @@
      *         @SWG\Schema(ref="#/definitions/AccountClass"),
      *     ),
 ```
-# 引用类数组的json数据格式
+# 引用自定义注释类数组的json数据格式
 ```
      *     @SWG\Parameter(
      *         name="body",
