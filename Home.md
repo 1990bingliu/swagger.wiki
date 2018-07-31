@@ -17,7 +17,7 @@
      *         required=true,
      *         @SWG\Schema(
      *              type="array",
-     *              @SWG\Items(ref="#/definitions/AccountClass2"),
+     *              @SWG\Items(ref="#/definitions/AccountClass"),
      *         )
      *     ),
 ```
